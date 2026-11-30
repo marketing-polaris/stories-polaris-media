@@ -1,0 +1,28 @@
+{
+  "tema": "Elige cómo planificar la semana (un tema por día, bloques de horas, objetivos semanales)",
+  "gancho": {
+    "titular": ["No hay", "plan", "bueno", "ni malo."],
+    "subtitulo_linea1": "Hay uno que encaja contigo:",
+    "subtitulo_linea2": "el que puedes",
+    "subrayado": "mantener.",
+    "teaser": "En la siguiente story: tres formas de planificar tu semana.",
+    "ilustracion_alt": "Calendario semanal de pared con un día rodeado en naranja",
+    "ilustracion_svg": "<path d=\"M60 150 C 150 144, 250 146, 340 152 L 336 600 C 250 605, 150 603, 64 598 Z\" fill=\"none\" stroke=\"#FFFEFA\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M62 240 C 150 236, 250 238, 338 243\" fill=\"none\" stroke=\"#FFFEFA\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M130 118 L 130 180 M270 118 L 270 180\" fill=\"none\" stroke=\"#FFCC8E\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M110 310 L 150 311 M250 312 L 290 313 M110 400 L 150 401 M110 500 L 150 501 M250 500 L 290 501\" fill=\"none\" stroke=\"#FFCC8E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M270 360 C 316 362, 322 440, 268 444 C 220 446, 212 366, 262 358\" fill=\"none\" stroke=\"#FE834A\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M250 402 L 266 418 L 292 384\" fill=\"none\" stroke=\"#FE834A\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M340 40 L340 76 M322 58 L358 58 M70 60 L70 84 M58 72 L82 72\" fill=\"none\" stroke=\"#FFE45E\" stroke-width=\"5\" stroke-linecap=\"round\"/>"
+  },
+  "opciones": {
+    "titular_l1": "Planifica",
+    "titular_l2": "tu semana.",
+    "subtitulo_l1": "Tres formas de ordenar tu semana.",
+    "subtitulo_l2": "Ninguna es la buena.",
+    "items": [
+      { "etiqueta": "Días", "titulo": "Si te pierdes en temas", "texto": "Un tema por día. Sabes qué toca al sentarte." },
+      { "etiqueta": "Horas", "titulo": "Si tu agenda va justa", "texto": "Bloques fijos en el calendario. Como una cita." },
+      { "etiqueta": "Metas", "titulo": "Si cada semana es distinta", "texto": "Tres objetivos el lunes. Tú eliges cuándo." }
+    ],
+    "cierre": "El bueno es el que",
+    "cierre_subrayado": "puedes mantener.",
+    "cta": { "tipo": "dm", "pregunta": "¿Con cuál te quedas?" },
+    "ilustracion_alt": "Calendario semanal con un día marcado en naranja",
+    "ilustracion_svg": "<path class=\"anim a-fill pop\" d=\"M162 156 L 222 157 L 221 206 L 163 205 Z\" fill=\"#FE834A\"/><path class=\"anim a-illu\" d=\"M40 50 C 110 46, 190 47, 260 52 L 257 262 C 190 266, 110 265, 43 261 Z\" pathLength=\"1\" stroke-dasharray=\"1\" stroke-dashoffset=\"0\" fill=\"none\" stroke=\"#40312B\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"anim a-illu\" d=\"M41 102 L 259 104\" pathLength=\"1\" stroke-dasharray=\"1\" stroke-dashoffset=\"0\" fill=\"none\" stroke=\"#40312B\" stroke-width=\"7\" stroke-linecap=\"round\"/><path class=\"anim a-illu\" d=\"M100 26 L 100 72 M200 26 L 200 72\" pathLength=\"1\" stroke-dasharray=\"1\" stroke-dashoffset=\"0\" fill=\"none\" stroke=\"#40312B\" stroke-width=\"8\" stroke-linecap=\"round\"/><path class=\"anim a-illu\" d=\"M42 156 L 258 157 M43 208 L 258 209 M102 104 L 103 262 M162 104 L 163 263 M222 104 L 221 263\" pathLength=\"1\" stroke-dasharray=\"1\" stroke-dashoffset=\"0\" fill=\"none\" stroke=\"#40312B\" stroke-width=\"6\" stroke-linecap=\"round\"/><path class=\"anim a-illu\" d=\"M176 182 L 188 194 L 208 168\" pathLength=\"1\" stroke-dasharray=\"1\" stroke-dashoffset=\"0\" fill=\"none\" stroke=\"#40312B\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  }
+}
