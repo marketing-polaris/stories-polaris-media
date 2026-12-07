@@ -1,0 +1,28 @@
+{
+  "tema": "Elige cómo hacer esquemas (mapa mental, llaves, tabla comparativa)",
+  "gancho": {
+    "titular": ["No hay", "esquema", "bueno", "ni malo."],
+    "subtitulo_linea1": "Hay uno que encaja contigo:",
+    "subtitulo_linea2": "el que puedes",
+    "subrayado": "mantener.",
+    "teaser": "En la siguiente story: tres formas de hacer tus esquemas.",
+    "ilustracion_alt": "Folio con una caja arriba unida con flechas a dos cajas y líneas de apuntes debajo",
+    "ilustracion_svg": "<path d=\"M62 44 C 150 40, 230 42, 290 46 L 340 98 L 336 600 C 250 604, 150 602, 64 598 Z\" fill=\"none\" stroke=\"#FFFEFA\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M290 48 L 288 98 L 338 98\" fill=\"none\" stroke=\"#FFFEFA\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M128 150 C 180 146, 230 147, 272 152 L 270 222 C 220 225, 175 224, 131 220 Z M160 186 L 240 187\" fill=\"none\" stroke=\"#FE834A\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M200 224 L 200 276 M200 276 C 160 278, 132 290, 130 326 M200 276 C 240 278, 268 290, 270 326\" fill=\"none\" stroke=\"#FE834A\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M82 330 C 120 327, 150 328, 180 332 L 178 392 C 145 395, 115 394, 84 390 Z M220 331 C 255 328, 290 329, 318 333 L 316 391 C 285 394, 250 393, 222 390 Z\" fill=\"none\" stroke=\"#FFCC8E\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M102 462 L 300 464 M102 512 L 262 513 M102 562 L 222 563\" fill=\"none\" stroke=\"#FFCC8E\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M372 18 L372 52 M355 35 L389 35 M30 110 L30 132 M19 121 L41 121\" fill=\"none\" stroke=\"#FFE45E\" stroke-width=\"5\" stroke-linecap=\"round\"/>"
+  },
+  "opciones": {
+    "titular_l1": "Elige tu",
+    "titular_l2": "esquema.",
+    "subtitulo_l1": "Tres formas de ordenar un tema.",
+    "subtitulo_l2": "Ninguna es la buena.",
+    "items": [
+      { "etiqueta": "Mapa", "titulo": "Si piensas en imágenes", "texto": "Idea en el centro y ramas. Colores si te ayudan." },
+      { "etiqueta": "Llaves", "titulo": "Si el tema va por partes", "texto": "Apartados dentro de apartados. Cero sombras." },
+      { "etiqueta": "Tabla", "titulo": "Si te lías con conceptos", "texto": "Columnas para comparar plazos, órganos o tipos." }
+    ],
+    "cierre": "El bueno es el que",
+    "cierre_subrayado": "repasas de verdad.",
+    "cta": { "tipo": "bio", "pregunta": "¿Con cuál te quedas?" },
+    "ilustracion_alt": "Mapa mental: una idea central en naranja con tres ramas hacia tres cajas",
+    "ilustracion_svg": "<circle class=\"anim a-fill pop\" cx=\"150\" cy=\"150\" r=\"30\" fill=\"#FE834A\"/><path class=\"anim a-illu\" d=\"M150 106 C 176 105, 194 126, 193 150 C 192 176, 174 194, 150 193 C 124 192, 106 174, 107 149 C 108 124, 126 107, 150 106 Z\" pathLength=\"1\" stroke-dasharray=\"1\" stroke-dashoffset=\"0\" fill=\"none\" stroke=\"#40312B\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"anim a-illu\" d=\"M150 104 L 151 68 M120 182 L 84 210 M180 182 L 216 210\" pathLength=\"1\" stroke-dasharray=\"1\" stroke-dashoffset=\"0\" fill=\"none\" stroke=\"#40312B\" stroke-width=\"7\" stroke-linecap=\"round\"/><path class=\"anim a-illu\" d=\"M104 20 C 135 17, 168 18, 196 22 L 195 66 C 165 69, 135 68, 106 65 Z\" pathLength=\"1\" stroke-dasharray=\"1\" stroke-dashoffset=\"0\" fill=\"none\" stroke=\"#40312B\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"anim a-illu\" d=\"M22 212 C 55 209, 90 210, 120 214 L 118 264 C 88 267, 55 266, 24 263 Z\" pathLength=\"1\" stroke-dasharray=\"1\" stroke-dashoffset=\"0\" fill=\"none\" stroke=\"#40312B\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"anim a-illu\" d=\"M180 213 C 212 210, 248 211, 278 215 L 276 265 C 246 268, 212 267, 182 264 Z\" pathLength=\"1\" stroke-dasharray=\"1\" stroke-dashoffset=\"0\" fill=\"none\" stroke=\"#40312B\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"anim a-fill pop\" d=\"M124 36 L 176 37 L 175 50 L 125 49 Z M42 232 L 98 233 L 97 245 L 43 244 Z M200 233 L 258 234 L 257 246 L 201 245 Z\" fill=\"#FE834A\"/>"
+  }
+}
