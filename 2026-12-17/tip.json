@@ -1,0 +1,28 @@
+{
+  "tema": "Elige cómo subrayar (colores, lápiz, palabra clave al margen)",
+  "gancho": {
+    "titular": ["No hay", "forma", "buena", "ni mala."],
+    "subtitulo_linea1": "Hay una que encaja contigo:",
+    "subtitulo_linea2": "la que puedes",
+    "subrayado": "mantener.",
+    "teaser": "En la siguiente story: tres formas de subrayar tu temario.",
+    "ilustracion_alt": "Rotulador fluorescente en diagonal acabando de subrayar una línea de texto",
+    "ilustracion_svg": "<path d=\"M262 40 C 290 52, 318 66, 346 82 L 226 330 C 198 318, 170 304, 142 288 Z\" fill=\"none\" stroke=\"#FFFEFA\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M242 84 C 270 96, 298 110, 324 126\" fill=\"none\" stroke=\"#FFFEFA\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M142 290 L 226 332 L 196 396 L 162 380 Z\" fill=\"#FE834A\" stroke=\"#FE834A\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M36 436 C 90 432, 140 434, 182 432\" fill=\"none\" stroke=\"#FE834A\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M40 436 L 330 438 M40 500 L 360 501 M40 562 L 300 563 M40 622 L 230 622\" fill=\"none\" stroke=\"#FFCC8E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M372 170 L372 204 M355 187 L389 187 M70 300 L70 324 M58 312 L82 312\" fill=\"none\" stroke=\"#FFE45E\" stroke-width=\"5\" stroke-linecap=\"round\"/>"
+  },
+  "opciones": {
+    "titular_l1": "Elige tu",
+    "titular_l2": "subrayado.",
+    "subtitulo_l1": "Tres formas de marcar el temario.",
+    "subtitulo_l2": "Ninguna es la buena.",
+    "items": [
+      { "etiqueta": "Colores", "titulo": "Si te ayuda lo visual", "texto": "Un color por dato: plazos, órganos, cifras." },
+      { "etiqueta": "Lápiz", "titulo": "Si aún no ves lo clave", "texto": "Marca suave al leer. Repasa y fija lo clave." },
+      { "etiqueta": "Margen", "titulo": "Si lo subrayas todo", "texto": "Cero color. Una palabra clave en el margen." }
+    ],
+    "cierre": "El bueno es el que",
+    "cierre_subrayado": "puedes mantener.",
+    "cta": { "tipo": "dm", "pregunta": "¿Con cuál te quedas?" },
+    "ilustracion_alt": "Rotulador fluorescente subrayando en naranja una línea entre otras líneas de texto",
+    "ilustracion_svg": "<path class=\"anim a-fill pop\" d=\"M28 200 C 80 197, 140 197, 186 196 L 188 226 C 140 227, 80 228, 30 230 Z\" fill=\"#FE834A\"/><path class=\"anim a-illu\" d=\"M30 160 L 150 161 M30 214 L 272 212 M30 262 L 220 263\" pathLength=\"1\" stroke-dasharray=\"1\" stroke-dashoffset=\"0\" fill=\"none\" stroke=\"#40312B\" stroke-width=\"7\" stroke-linecap=\"round\"/><path class=\"anim a-illu\" d=\"M232 18 C 250 26, 268 36, 286 46 L 222 152 C 204 144, 188 134, 170 124 Z\" pathLength=\"1\" stroke-dasharray=\"1\" stroke-dashoffset=\"0\" fill=\"none\" stroke=\"#40312B\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"anim a-illu\" d=\"M220 50 C 236 58, 252 66, 268 76\" pathLength=\"1\" stroke-dasharray=\"1\" stroke-dashoffset=\"0\" fill=\"none\" stroke=\"#40312B\" stroke-width=\"7\" stroke-linecap=\"round\"/><path class=\"anim a-fill pop\" d=\"M172 128 L 220 154 L 198 192 L 180 182 Z\" fill=\"#FE834A\"/><path class=\"anim a-illu\" d=\"M170 124 L 222 152 L 198 194 L 178 183 Z\" pathLength=\"1\" stroke-dasharray=\"1\" stroke-dashoffset=\"0\" fill=\"none\" stroke=\"#40312B\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  }
+}
