@@ -1,0 +1,48 @@
+{
+  "tema": "Elige cómo estudiar en fiestas (mínimo diario, mañanas de foco, parar y volver)",
+  "gancho": {
+    "titular": [
+      "No hay",
+      "plan",
+      "bueno",
+      "ni malo."
+    ],
+    "subtitulo_linea1": "Hay uno que encaja contigo:",
+    "subtitulo_linea2": "el que puedes",
+    "subrayado": "mantener.",
+    "teaser": "En la siguiente story: tres formas de estudiar estas fiestas.",
+    "ilustracion_alt": "Una estrella de la que cuelga una guirnalda de luces que acaba en un libro abierto",
+    "ilustracion_svg": "<path d=\"M250 20 C 256 58, 264 66, 300 72 C 264 78, 256 86, 250 124 C 244 86, 236 78, 200 72 C 236 66, 244 58, 250 20 Z\" fill=\"#FFE45E\"/><path d=\"M250 132 C 150 190, 340 250, 232 322 S 118 420, 200 494\" fill=\"none\" stroke=\"#FFCC8E\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M224 176 l0 0.1 M256 236 l0 0.1 M240 300 l0 0.1 M180 362 l0 0.1 M168 430 l0 0.1\" fill=\"none\" stroke=\"#FE834A\" stroke-width=\"24\" stroke-linecap=\"round\"/><path d=\"M200 502 C 150 474, 82 472, 30 492 L 32 620 C 84 602, 150 602, 200 630 C 250 602, 318 602, 370 620 L 368 492 C 318 472, 250 474, 200 502 Z M200 502 L200 628\" fill=\"none\" stroke=\"#FFFEFA\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M62 526 C 100 514, 140 514, 172 528 M62 566 C 100 554, 140 554, 172 568 M228 528 C 260 514, 300 514, 338 526 M228 568 C 260 554, 300 554, 338 566\" fill=\"none\" stroke=\"#FFCC8E\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M350 170 L350 200 M335 185 L365 185 M80 260 L80 284 M68 272 L92 272\" fill=\"none\" stroke=\"#FFE45E\" stroke-width=\"5\" stroke-linecap=\"round\"/>"
+  },
+  "opciones": {
+    "titular_l1": "Elige tus",
+    "titular_l2": "fiestas.",
+    "subtitulo_l1": "Tres formas de estudiar en fiestas.",
+    "subtitulo_l2": "Ninguna es la buena.",
+    "items": [
+      {
+        "etiqueta": "Mínimo",
+        "titulo": "Si temes perder el hilo",
+        "texto": "30 min al día. Repaso corto entre comidas."
+      },
+      {
+        "etiqueta": "Foco",
+        "titulo": "Si tienes días libres",
+        "texto": "Mañanas de 9 a 12. Tardes con la familia."
+      },
+      {
+        "etiqueta": "Parar",
+        "titulo": "Si llegas fundido",
+        "texto": "Desconecta del todo. Vuelve con fecha fija."
+      }
+    ],
+    "cierre": "El bueno es el que",
+    "cierre_subrayado": "puedes mantener.",
+    "cta": {
+      "tipo": "bio",
+      "pregunta": "¿Cuál es el tuyo?"
+    },
+    "ilustracion_alt": "Caja de regalo naranja con lazo",
+    "ilustracion_svg": "<path class=\"anim a-fill pop\" d=\"M64 136 L236 134 L238 268 L62 270 Z\" fill=\"#FE834A\"/><path class=\"anim a-illu\" d=\"M64 136 L236 134 L238 268 L62 270 Z\" pathLength=\"1\" stroke-dasharray=\"1\" stroke-dashoffset=\"0\" fill=\"none\" stroke=\"#40312B\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"anim a-illu\" d=\"M48 104 C 110 100, 190 100, 252 103 L 250 136 C 190 134, 110 134, 50 137 Z\" pathLength=\"1\" stroke-dasharray=\"1\" stroke-dashoffset=\"0\" fill=\"none\" stroke=\"#40312B\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"anim a-illu\" d=\"M150 102 L151 270\" pathLength=\"1\" stroke-dasharray=\"1\" stroke-dashoffset=\"0\" fill=\"none\" stroke=\"#40312B\" stroke-width=\"8\" stroke-linecap=\"round\"/><path class=\"anim a-illu\" d=\"M150 100 C 118 56, 74 66, 96 96 C 108 106, 138 104, 150 100 C 162 104, 192 106, 204 96 C 226 66, 182 56, 150 100\" pathLength=\"1\" stroke-dasharray=\"1\" stroke-dashoffset=\"0\" fill=\"none\" stroke=\"#40312B\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle class=\"anim a-fill pop\" cx=\"150\" cy=\"100\" r=\"10\" fill=\"#40312B\"/>"
+  }
+}
